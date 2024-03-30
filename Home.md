@@ -9,7 +9,8 @@ The extension helps you to **generate or upscale large images (≥2K) with limit
 - Our original Tiled VAE method
 - My original Tiled Noise Inversion method
 
-## Features
+
+### Features
 
 - Core
   - [x] [Tiled VAE](#tiled-vae)
@@ -26,7 +27,20 @@ The extension helps you to **generate or upscale large images (≥2K) with limit
 👉 Quickstart Tutorial: [Tutorial for multidiffusion upscaler for automatic1111](https://civitai.com/models/34726), thanks to [@PotatoBananaApple](https://github.com/pkuliyi2015/multidiffusion-upscaler-for-automatic1111/discussions/120) 🎉
 
 
-## License
+### Installation
+
+⚪ install from Official Market
+
+- Open Automatic1111 WebUI -> Click Tab "Extensions" -> Click Tab "Available" -> Find "[TiledDiffusion with Tiled VAE]" -> Click "Install"
+
+⚪ install from git URL
+
+- Open Automatic1111 WebUI -> Click Tab "Extensions" -> Click Tab "Install from URL" -> type in https://github.com/pkuliyi2015/multidiffusion-upscaler-for-automatic1111.git -> Click "Install" 
+
+![installation](https://github.com/pkuliyi2015/multidiffusion-img-demo/blob/master/installation.png?raw=true)
+
+
+### License
 
 Great thanks to all contributors! 🎉🎉🎉  
 This work is licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License][cc-by-nc-sa].
